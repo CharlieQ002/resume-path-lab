@@ -7,8 +7,8 @@ description: "Data analyst intern resume example and project guide: present SQL,
 summary: "A complete data analyst intern resume example with project rewrites, section ordering, and checks for accurate, relevant evidence."
 template: entry-level-data-science-resume-template.docx
 related: ["entry-level-data-analyst-resume", "data-science-internship-resume", "sql-projects-for-resume", "internship-resume-computer-science"]
-published: auto
-updated: auto
+published: 2026-11-30
+updated: 2026-11-30
 ---
 # Data Analyst Intern Resume: Example and Project-First Guide
 

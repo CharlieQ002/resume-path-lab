@@ -7,8 +7,8 @@ description: "React projects for a resume: practical ideas with state, accessibi
 summary: "Seven React project ideas with implementation evidence, accessibility and testing checks, and resume bullets that go beyond component lists."
 template: software-engineer-resume-no-experience-template.docx
 related: ["entry-level-software-developer-portfolio", "software-engineer-resume-no-experience", "how-to-list-projects-on-resume", "internship-resume-computer-science"]
-published: auto
-updated: auto
+published: 2026-12-02
+updated: 2026-12-02
 ---
 # React Projects for a Resume: Ideas and Copy-Ready Bullets
 

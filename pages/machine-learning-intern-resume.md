@@ -7,8 +7,8 @@ description: "Machine learning intern resume example and project guide: show bas
 summary: "A complete ML intern resume example with project rewrites, section ordering, and evidence checks for research and applied internship tracks."
 template: entry-level-ml-engineer-resume-template.docx
 related: ["entry-level-machine-learning-engineer-resume", "how-to-write-machine-learning-resume-without-experience", "machine-learning-projects-for-resume", "data-science-internship-resume"]
-published: auto
-updated: auto
+published: 2026-12-04
+updated: 2026-12-04
 ---
 # Machine Learning Intern Resume: Example and Project-First Guide
 

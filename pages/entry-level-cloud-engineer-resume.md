@@ -7,8 +7,8 @@ description: "Entry-level cloud engineer resume example and project guide: show 
 summary: "A complete cloud engineer resume example with deployment projects, evidence-based bullets, and checks for security, reliability, and cost awareness."
 template: software-engineer-resume-no-experience-template.docx
 related: ["software-engineer-resume-no-experience", "entry-level-data-engineer-resume", "entry-level-software-developer-portfolio", "internship-resume-computer-science"]
-published: auto
-updated: auto
+published: 2026-12-07
+updated: 2026-12-07
 ---
 # Entry-Level Cloud Engineer Resume: Example, Projects, and Skills
 

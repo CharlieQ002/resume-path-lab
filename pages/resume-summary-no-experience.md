@@ -7,8 +7,8 @@ description: "Resume summary with no experience: a practical formula, examples b
 summary: "Write a no-experience resume summary with a simple evidence formula, examples for six backgrounds, and a final claim-by-claim review."
 template: software-engineer-resume-no-experience-template.docx
 related: ["resume-with-no-work-experience", "machine-learning-resume-summary-examples", "resume-skills-section-tech", "software-engineer-resume-no-experience"]
-published: auto
-updated: auto
+published: 2026-12-09
+updated: 2026-12-09
 ---
 # Resume Summary With No Experience: Examples and Formula
 

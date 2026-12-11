@@ -4,12 +4,12 @@ Resume Path Lab is a free resource for people writing their first technical resu
 
 ## What we publish
 
-We publish copy-ready resume examples, bullet templates, and step-by-step guides for entry-level candidates targeting machine learning, software engineering, and data roles. Every guide includes:
+We publish copy-ready resume examples, bullet templates, and step-by-step guides for entry-level candidates targeting machine learning, software engineering, and data roles. The format follows the question:
 
-- A complete, realistic resume example you can study line by line
-- Copy-ready bullet templates with placeholders you fill in
-- A breakdown of why each example works, from a recruiter's point of view
-- Common mistakes that quietly get entry-level resumes filtered out
+- Role guides include complete resume or cover letter examples when a full document is useful
+- Focused guides use annotated sections, bullets, and before-and-after rewrites
+- Copy-ready placeholders help you adapt examples to your real work
+- Explanations show why an example works and which common mistakes to avoid
 
 We also maintain a free ATS keyword checker that compares recognized technical skills in a job description and resume. It runs entirely in the visitor's browser, requires no sign-up, and explains its dictionary and limitations instead of presenting an invented hiring score.
 

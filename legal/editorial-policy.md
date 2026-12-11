@@ -12,7 +12,7 @@ We publish resume guides for entry-level candidates in machine learning, softwar
 
 1. **Pick a real question.** We choose topics based on what entry-level candidates actually search for, not on what tools want to sell.
 2. **Research the task.** We review established career resources and current job-search guidance for structure and open questions, then write original explanations and examples rather than copying reference text.
-3. **Show, don't lecture.** Every guide includes at least one full resume or cover letter example and templates you can copy directly. Examples are illustrative, not candidate case studies.
+3. **Show, don't lecture.** Each guide uses the example format that fits its question: a complete resume or cover letter for role guides, or annotated sections, bullets, and rewrites for focused topics. Examples are illustrative, not candidate case studies.
 4. **Check the evidence.** Reviews look for unsupported metrics, invented experience, repeated phrasing, broken links, and claims that go beyond what an example demonstrates.
 5. **No promises.** We never claim a template guarantees interviews or jobs. Hiring outcomes depend on factors no website controls.
 

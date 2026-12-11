@@ -7,8 +7,8 @@ description: "Resume objective vs summary explained with entry-level examples: c
 summary: "Learn when a resume objective adds direction, when a summary adds evidence, and how to rewrite the same background for each opening."
 template: software-engineer-resume-no-experience-template.docx
 related: ["resume-with-no-work-experience", "machine-learning-resume-summary-examples", "resume-skills-section-tech", "software-engineer-resume-no-experience"]
-published: auto
-updated: auto
+published: 2026-12-11
+updated: 2026-12-11
 ---
 # Resume Objective vs Summary: Entry-Level Examples and Decision Guide
 

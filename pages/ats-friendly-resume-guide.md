@@ -53,7 +53,7 @@ These rules are not aesthetic.
 They are parsing requirements.
 
 ### 1. Use a single-column layout
-Two-column resumes are the number one parsing failure.
+Two-column resumes can create reading-order problems in some parsing workflows. A single-column layout is the safer default when the employer does not specify another format.
 Many ATS systems read text top to bottom across the full page width, which interleaves the left and right columns into nonsense.
 
 ### 2. Use standard section headings
@@ -155,7 +155,7 @@ Graduation: May 2026
 
 ## Why this example works
 
-- the layout is one column with standard headings, so any mainstream ATS can parse it
+- the layout uses one column and standard headings to reduce avoidable parsing risks; the final file still needs a plain-text check
 - every keyword in the skills section also appears inside a project or experience bullet
 - the summary names the exact target role instead of saying "tech professional"
 - contact details are plain text in the body, including full URLs a parser can extract
@@ -226,7 +226,7 @@ Before you submit any application, run through this list:
 5. Does every listed skill also appear in a bullet?
 6. Is my contact info in the body, not the header?
 
-If all six are yes, the software side is handled.
+If all six are yes, you have reduced several common parsing and keyword risks. This checklist does not reproduce every employer's setup.
 
 ## Run a plain-text parsing test
 
@@ -251,7 +251,7 @@ Usually no. Most platforms store and index applications, then let recruiters sea
 Both text-based PDF and .docx parse well in modern systems. Follow whatever the portal requests. If unspecified, a text-based PDF is a safe default.
 
 ### Should I use a resume template from Canva or a design tool?
-For tech jobs, no. Most of those templates use columns, graphics, and text boxes that break parsing. Build a plain document in Word or Google Docs instead.
+Use caution. Some design-led templates use columns, graphics, or text boxes that can create parsing or reading-order problems. If you use one, test the exported file as plain text; a plain Word or Google Docs layout is a simpler default.
 
 ### How many keywords should I match from the job description?
 Match every hard requirement you genuinely have, and back each one with a bullet or skill line. Never add keywords for skills you lack, because the interview will expose it fast.

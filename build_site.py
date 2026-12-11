@@ -431,6 +431,7 @@ LEGAL_PAGES = [
         'title': f'About {SITE_NAME}',
         'nav': 'About',
         'description': 'What Resume Path Lab publishes, why it exists, and how we write our entry-level resume guides.',
+        'updated': '2026-12-11',
     },
     {
         'slug': 'contact',
@@ -443,6 +444,7 @@ LEGAL_PAGES = [
         'title': 'Privacy Policy',
         'nav': 'Privacy Policy',
         'description': 'What information Resume Path Lab collects, how cookies and advertising work, and your choices.',
+        'updated': '2026-12-11',
     },
     {
         'slug': 'terms',
@@ -461,6 +463,7 @@ LEGAL_PAGES = [
         'title': 'Editorial Policy',
         'nav': 'Editorial Policy',
         'description': 'How Resume Path Lab creates, reviews, and updates its resume guides, and our independence commitments.',
+        'updated': '2026-12-11',
     },
 ]
 

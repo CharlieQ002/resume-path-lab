@@ -79,6 +79,7 @@ Controls use 10–12px radii, content panels 14px, and the workbench 16px. Pills
 ## 6. Components
 
 - **Header:** brand, primary links, template action, mobile disclosure; native `<details>` on small screens.
+- **ATS keyword checker:** paired plain-text fields, local comparison, matched and not-found groups, explicit limitations, example and reset controls; no uploads or hiring-score claims.
 - **Hero workbench:** example label, project name, real guide bullet, annotation; decorative identity lines may be hidden on narrow screens.
 - **Guide row:** title, summary, reading time, template availability; rows are separated by rules rather than nested cards.
 - **Article aids:** breadcrumbs, quick summary, contents, takeaways, author, downloads, related guides.

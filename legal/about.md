@@ -11,6 +11,8 @@ We publish copy-ready resume examples, bullet templates, and step-by-step guides
 - A breakdown of why each example works, from a recruiter's point of view
 - Common mistakes that quietly get entry-level resumes filtered out
 
+We also maintain a free ATS keyword checker that compares recognized technical skills in a job description and resume. It runs entirely in the visitor's browser, requires no sign-up, and explains its dictionary and limitations instead of presenting an invented hiring score.
+
 ## Why this site exists
 
 Most resume advice is written for people who already have years of experience. Entry-level candidates face a different problem: no formal work history, only projects, coursework, and internships to work with. Generic advice does not solve that.

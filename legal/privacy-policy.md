@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: September 22, 2026
+Last updated: December 11, 2026
 
 Resume Path Lab ("we", "our", "this site") operates resumepathlab.com. This page explains what information we collect, how we use it, and the choices you have.
 
@@ -11,6 +11,10 @@ We do not ask you to create an account, and we do not collect your name, resume 
 - Your browser type, device type, and approximate location (country or region)
 - The pages you visit and how long you stay on them
 - The site or search engine that referred you here
+
+## Keyword checker text
+
+Text pasted into the ATS keyword checker is processed locally in your browser. The tool does not transmit that text to Resume Path Lab, create an account, or save a resume history. Closing or refreshing the page discards the text. You may remove names and contact details before using it without changing the comparison. Advertising or analytics services present on the page are described below.
 
 ## Cookies and advertising
 

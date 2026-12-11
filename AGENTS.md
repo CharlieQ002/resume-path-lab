@@ -22,6 +22,8 @@ publish_next.py → 每次校验并移动一篇 ready 文章到 pages/；--check
 PRODUCT.md      → 产品、受众、约束与无障碍要求
 DESIGN.md       → 当前视觉方向、设计 token、组件与响应式规范
 site/           → 构建产物（已提交进仓库，Cloudflare Pages 发布的就是它）
+static/keyword-checker.js → ATS 关键词对照工具源脚本（构建时复制到 site/assets/）
+site/ats-keyword-checker.html → 构建生成的免费工具页（导航 "ATS checker" 指向它）
 site/templates.html → 构建生成的模板下载页（导航 CTA "Free Templates" 指向它）
 site/downloads/ → Word 模板 docx
 site/assets/og/ → OG 分享图（每页一张 1200x630 png，没有则自动回退 home.png）

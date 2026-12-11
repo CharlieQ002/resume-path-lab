@@ -1,6 +1,6 @@
 # Editorial Policy
 
-Last updated: September 22, 2026
+Last updated: December 11, 2026
 
 This page explains how Resume Path Lab creates, reviews, and maintains its guides.
 
@@ -19,6 +19,10 @@ We publish resume guides for entry-level candidates in machine learning, softwar
 ## Accuracy and updates
 
 Resume conventions change. We review guides periodically and update examples, tools, and terminology when practices shift. Each guide shows its last-updated date at the top. If you spot something outdated or wrong, tell us through the Contact page — corrections are fast.
+
+## Tool methodology
+
+The ATS keyword checker uses a documented dictionary of common technical skills and abbreviations to compare pasted job descriptions and resumes. Its counts describe only recognized text matches; they are not employer ATS scores or hiring predictions. The tool identifies not-found terms without instructing users to add unsupported qualifications, and it explains that formatting, qualifications, and unsupported terms require separate review.
 
 ## Independence
 

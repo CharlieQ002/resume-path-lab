@@ -201,6 +201,7 @@ PAGES = [
         'nav': 'ATS Resume Guide',
         'keyword': 'ats friendly resume for tech jobs',
         'description': 'What an ATS actually does, the formatting rules that keep a tech resume parseable, a keyword-matching method, and a full ATS-friendly example.',
+        'updated': '2026-12-11',
         'summary': 'How applicant tracking systems really filter resumes, the format rules that survive parsing, and a complete ATS-friendly example.',
         'template': 'entry-level-ml-engineer-resume-template.docx',
         'related': [
@@ -623,6 +624,7 @@ def extract_faq(markdown: str) -> list[tuple[str, str]]:
 def build_nav() -> str:
     links = [
         ('/#guides', 'All guides'),
+        ('/ats-keyword-checker', 'ATS checker'),
         ('/pages/entry-level-machine-learning-engineer-resume', 'Machine learning'),
         ('/pages/software-engineer-resume-no-experience', 'Software'),
         ('/pages/entry-level-data-science-resume', 'Data'),
@@ -723,7 +725,7 @@ def build_footer_nav() -> str:
 
 
 def build_footer_guides() -> str:
-    links = []
+    links = ['<a href="/ats-keyword-checker">ATS keyword checker</a>']
     for page in PAGES:
         if page.get('pillar'):
             links.append(f'<a href="/pages/{page["slug"]}">{html.escape(page["nav"])}</a>')
@@ -763,7 +765,7 @@ def shell(title: str, description: str, canonical: str, nav_html: str, body: str
   <meta name="twitter:image" content="{html.escape(og_image)}">
   <meta name="twitter:title" content="{html.escape(title)}">
   <meta name="twitter:description" content="{html.escape(description)}">
-{extra_head}  <link rel="stylesheet" href="/styles.css?v=20261126-4">
+{extra_head}  <link rel="stylesheet" href="/styles.css?v=20261211-1">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -858,6 +860,7 @@ def build_home(nav_html: str) -> None:
     <ul class="hero-proof" aria-label="Library highlights">
       <li>{len(PAGES)} practical guides</li>
       <li>3 free Word templates</li>
+      <li>Free ATS keyword checker</li>
       <li>No sign-up</li>
     </ul>
   </div>
@@ -880,6 +883,14 @@ def build_home(nav_html: str) -> None:
     <p class="workbench-caption">From coursework to credible proof.</p>
   </div>
 </section>
+<section class="tool-promo" aria-labelledby="tool-promo-title">
+  <div>
+    <p class="tool-promo-label">FREE TOOL · PRIVATE BY DESIGN</p>
+    <h2 id="tool-promo-title">Compare your resume with a real job description.</h2>
+    <p>See which recognized technical skills appear in both documents and which are missing. Runs entirely in your browser, with no upload or sign-up.</p>
+  </div>
+  <a class="btn-primary" href="/ats-keyword-checker">Check my resume keywords</a>
+</section>
 <div id="guides" class="guide-index">
 {''.join(sections)}
 </div>
@@ -891,7 +902,7 @@ def build_home(nav_html: str) -> None:
   <ol class="method-list">
     <li><strong>Study a complete example.</strong> See how the summary, skills, projects, and education work together.</li>
     <li><strong>Adapt copy-ready bullets.</strong> Replace the placeholders with your actual tools, decisions, and results.</li>
-    <li><strong>Map it to the job.</strong> Mirror the employer's language truthfully, then download the matching Word template.</li>
+    <li><strong>Map it to the job.</strong> Mirror the employer's language truthfully, then <a href="/ats-keyword-checker">compare recognized skills with the job description</a>.</li>
   </ol>
 </section>
 '''
@@ -932,6 +943,7 @@ def build_status(nav_html: str) -> None:
     <h2>Live now</h2>
     <ul>
       <li>{len(PAGES)} full resume guides (about {total_words:,} words of copy-ready content)</li>
+      <li><a href="/ats-keyword-checker">Free ATS keyword checker</a> with transparent, in-browser text comparison and no sign-up</li>
       <li>About, Contact, Editorial Policy, Privacy Policy, Terms, and Disclaimer pages</li>
       <li>3 downloadable Word resume templates (ATS-safe single-column layouts)</li>
       <li>FAQ structured data, canonical URLs, Open Graph images on every page</li>
@@ -1007,6 +1019,128 @@ def build_templates(nav_html: str) -> None:
         ),
         encoding='utf-8',
     )
+
+
+def build_keyword_checker(nav_html: str) -> None:
+    canonical = f'{BASE_URL}/ats-keyword-checker'
+    body = '''
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="crumb-sep">/</span><span class="crumb-current">ATS keyword checker</span></nav>
+<section class="page-head compact">
+  <p class="page-context">FREE BROWSER TOOL</p>
+  <h1>ATS Keyword Checker for Technical Resumes</h1>
+  <p class="lead">Paste a job description and your resume text. Compare recognized technical skills, identify honest wording gaps, and decide what evidence to strengthen before you apply.</p>
+  <ul class="tool-trust" aria-label="Tool benefits">
+    <li>No sign-up</li>
+    <li>No file upload</li>
+    <li>Text stays in your browser</li>
+  </ul>
+</section>
+<section class="checker-shell" aria-labelledby="checker-title">
+  <div class="checker-heading">
+    <h2 id="checker-title">Compare two plain-text documents</h2>
+    <p>For the cleanest result, copy your resume from the final PDF or Word file rather than an old draft.</p>
+  </div>
+  <form id="keyword-form" class="keyword-form">
+    <div class="checker-inputs">
+      <div class="checker-field">
+        <label for="job-description">1. Job description</label>
+        <textarea id="job-description" name="job-description" rows="14" required placeholder="Paste the responsibilities, requirements, and preferred qualifications here."></textarea>
+      </div>
+      <div class="checker-field">
+        <label for="resume-text">2. Resume text</label>
+        <textarea id="resume-text" name="resume-text" rows="14" required placeholder="Copy and paste your complete resume, including skills, projects, experience, and education."></textarea>
+      </div>
+    </div>
+    <p id="checker-error" class="checker-error" role="alert" hidden></p>
+    <div class="checker-actions">
+      <button class="btn-primary" type="submit">Compare keywords</button>
+      <button class="btn-secondary" id="load-example" type="button">Load a worked example</button>
+      <button class="btn-plain" id="reset-checker" type="button">Clear</button>
+    </div>
+    <p class="checker-privacy">Your text is processed locally in this page. It is not sent to Resume Path Lab, saved in an account, or used to train a model.</p>
+  </form>
+  <noscript><p class="noscript-note">JavaScript is disabled. The comparison needs JavaScript, but the manual method and worked example below remain available.</p></noscript>
+  <section id="checker-results" class="tool-results" aria-label="Keyword comparison results" tabindex="-1" hidden></section>
+</section>
+<article class="prose tool-guide">
+  <h2>How this checker works</h2>
+  <p>The tool looks for a documented set of programming languages, frameworks, databases, cloud platforms, data tools, testing tools, and workflow terms in the job description. It then checks whether the same skill or a common abbreviation appears in your resume. For example, <code>React</code> and <code>React.js</code> are treated as equivalent, as are <code>PostgreSQL</code> and <code>Postgres</code>.</p>
+  <p>The result reports only what the text comparison can establish. It does not predict whether an employer will interview you, measure the quality of your experience, or reproduce any company's applicant tracking system. A missing term can reflect a genuine skill gap, different wording, or a skill outside the supported dictionary.</p>
+
+  <h2>A worked example</h2>
+  <p>Suppose a junior software job asks for Python, React, SQL, AWS, and Docker. Your resume describes Python, React.js, and SQL but never mentions AWS or Docker. The checker recognizes five job skills, finds three in the resume, and lists AWS and Docker as not found.</p>
+  <p>That does not mean you should paste AWS and Docker into the skills section. If you deployed a project to AWS, replace a vague phrase such as <code>deployed online</code> with the truthful, searchable phrase <code>deployed to AWS</code>. If you have never used Docker, leave it out and strengthen the evidence you actually have. A keyword is useful only when a project, job, course, or other experience supports it.</p>
+
+  <h2>How to act on the result</h2>
+  <ol>
+    <li><strong>Separate requirements from preferences.</strong> Give more attention to skills described as required or repeated across responsibilities and qualifications.</li>
+    <li><strong>Recover honest matches.</strong> Look for work you described generically, such as <code>built a backend service</code>, when <code>built a REST API</code> would be more precise and truthful.</li>
+    <li><strong>Attach skills to evidence.</strong> A skills list can help a recruiter find your resume, but a project bullet showing what you built, measured, tested, or improved gives the skill credibility.</li>
+    <li><strong>Leave unsupported terms out.</strong> A high match count is not worth an interview you cannot substantiate. The tool intentionally never tells you to add a missing keyword automatically.</li>
+    <li><strong>Check parsing separately.</strong> Keyword overlap cannot detect broken reading order, text trapped in an image, or contact details lost in a document header. Use the plain-text test in our <a href="/pages/ats-friendly-resume-guide">ATS-friendly resume guide</a>.</li>
+  </ol>
+
+  <h2>No JavaScript? Use the manual method</h2>
+  <p>Open the job description and highlight each technical tool, language, platform, and method. Mark the items that are required rather than optional. Search your final resume text for each exact term and any common abbreviation you genuinely use. Then check whether every matched skill also has evidence in a project, experience, coursework, or education entry.</p>
+  <p>This manual review is slower, but it follows the same principle as the tool: recover accurate language, do not invent qualifications, and keep relevant proof visible. You can also load the worked example above to see the comparison format without using your own information.</p>
+
+  <h2>Privacy and limitations</h2>
+  <p>Comparison runs in your browser with no network request from the tool. Closing or refreshing the page discards your text; the tool does not create an account or store a resume history. You can remove names, phone numbers, email addresses, and other identifying details before pasting without changing the keyword result.</p>
+  <p>The checker supports common technical skills rather than every tool or soft skill. It does not evaluate degrees, work authorization, years of experience, location, writing quality, resume length, or formatting. Treat it as one editing aid, then read the complete job description and make your own judgment.</p>
+
+  <h2>FAQ</h2>
+  <h3>Is this a real ATS score?</h3>
+  <p>No. Employers configure applicant tracking systems differently, and a public keyword comparison cannot reproduce those settings. The percentage describes only recognized skill terms in the pasted job description that also appear in the resume.</p>
+  <h3>Should I add every missing keyword?</h3>
+  <p>No. Add a term only when it accurately describes your skills and you can support it with experience or a project. Otherwise, leave it out or build the skill before claiming it.</p>
+  <h3>Does a higher match guarantee an interview?</h3>
+  <p>No. Hiring also depends on qualifications, relevant evidence, competition, work authorization, and employer decisions. This tool does not make interview or employment guarantees.</p>
+  <h3>Why did the checker miss one of my skills?</h3>
+  <p>The dictionary covers common entry-level technical terms but cannot include every product, library, or new abbreviation. Add that skill to your manual review; a missed term is a limitation of the comparison, not a judgment about your ability.</p>
+  <h3>What should I do after comparing keywords?</h3>
+  <p>Revise vague wording, strengthen project bullets with truthful evidence, and verify that your exported resume still parses as readable plain text. Our <a href="/pages/how-to-list-projects-on-resume">project bullet guide</a> and <a href="/templates">free Word templates</a> can help with those next steps.</p>
+</article>
+'''
+    schemas = [
+        {
+            '@context': 'https://schema.org',
+            '@type': 'WebApplication',
+            'name': 'Resume Path Lab ATS Keyword Checker',
+            'url': canonical,
+            'description': 'Compare recognized technical skills in a job description and resume directly in your browser.',
+            'applicationCategory': 'BusinessApplication',
+            'operatingSystem': 'Any modern web browser',
+            'browserRequirements': 'Requires JavaScript for the interactive comparison',
+            'isAccessibleForFree': True,
+            'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'},
+            'publisher': {'@type': 'Organization', 'name': SITE_NAME, 'url': BASE_URL},
+        },
+        {
+            '@context': 'https://schema.org',
+            '@type': 'BreadcrumbList',
+            'itemListElement': [
+                {'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': f'{BASE_URL}/'},
+                {'@type': 'ListItem', 'position': 2, 'name': 'ATS Keyword Checker', 'item': canonical},
+            ],
+        },
+    ]
+    extra_head = '\n'.join(json_ld(schema) for schema in schemas)
+    extra_head += '\n  <script defer src="/assets/keyword-checker.js?v=20261211"></script>\n'
+    (SITE_DIR / 'ats-keyword-checker.html').write_text(
+        shell(
+            f'Free ATS Keyword Checker for Tech Resumes | {SITE_NAME}',
+            'Compare a job description with your resume using a free, private ATS keyword checker. See matched and missing technical skills without sign-up or upload.',
+            canonical,
+            nav_html,
+            body,
+            extra_head=extra_head,
+        ),
+        encoding='utf-8',
+    )
+    assets_dir = SITE_DIR / 'assets'
+    assets_dir.mkdir(parents=True, exist_ok=True)
+    source = (ROOT / 'static' / 'keyword-checker.js').read_text(encoding='utf-8')
+    (assets_dir / 'keyword-checker.js').write_text(source, encoding='utf-8')
 
 
 def build_legal(page: dict, nav_html: str) -> None:
@@ -1291,7 +1425,12 @@ def build_404(nav_html: str) -> None:
 
 
 def build_seo_files() -> None:
-    urls = [(f'{BASE_URL}/', TODAY), (f'{BASE_URL}/status', TODAY), (f'{BASE_URL}/templates', TODAY)]
+    urls = [
+        (f'{BASE_URL}/', TODAY),
+        (f'{BASE_URL}/status', TODAY),
+        (f'{BASE_URL}/templates', TODAY),
+        (f'{BASE_URL}/ats-keyword-checker', TODAY),
+    ]
     for page in PAGES:
         urls.append((f"{BASE_URL}/pages/{page['slug']}", page.get('updated', CONTENT_REVIEW_DATE)))
     for page in LEGAL_PAGES:
@@ -1354,7 +1493,7 @@ body {
 a { color: var(--accent); text-decoration-thickness: .08em; text-underline-offset: .18em; }
 a:hover { text-decoration: underline; }
 button, a, summary { -webkit-tap-highlight-color: transparent; }
-a:focus-visible, summary:focus-visible, button:focus-visible {
+a:focus-visible, summary:focus-visible, button:focus-visible, textarea:focus-visible {
   outline: 3px solid var(--note); outline-offset: 4px;
 }
 svg { flex: 0 0 auto; }
@@ -1493,6 +1632,65 @@ svg { flex: 0 0 auto; }
 .method-list li { padding-left: 8px; line-height: 1.65; }
 .method-list li + li { margin-top: 20px; }
 .method-list strong { display: block; color: #fff; }
+.value-prop a { color: #fff; }
+.tool-promo {
+  display: flex; align-items: center; justify-content: space-between; gap: 32px;
+  margin: 0 0 48px; padding: 30px 32px; background: var(--panel); border: 1px solid var(--line); border-radius: 16px;
+}
+.tool-promo > div { max-width: 720px; }
+.tool-promo-label { margin: 0 0 8px; color: var(--note); font-size: .78rem; font-weight: 800; letter-spacing: .06em; }
+.tool-promo h2 { margin: 0; font-family: var(--font-display); font-size: 1.8rem; line-height: 1.35; letter-spacing: -.02em; }
+.tool-promo p:last-child { margin: 10px 0 0; color: var(--muted); line-height: 1.65; }
+.tool-promo .btn-primary { flex: 0 0 auto; }
+
+.tool-trust { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 24px 0 0; padding: 0; list-style: none; color: var(--accent-strong); font-size: .9rem; font-weight: 700; }
+.tool-trust li { position: relative; padding-left: 17px; }
+.tool-trust li::before { content: ""; position: absolute; left: 0; top: .7em; width: 6px; height: 6px; background: var(--accent); }
+.checker-shell { padding: 34px; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; }
+.checker-heading { max-width: 760px; margin-bottom: 26px; }
+.checker-heading h2 { margin: 0 0 8px; font-family: var(--font-display); font-size: 1.75rem; line-height: 1.35; }
+.checker-heading p { margin: 0; color: var(--muted); }
+.checker-inputs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.checker-field { min-width: 0; }
+.checker-field label { display: block; margin-bottom: 9px; font-weight: 750; }
+.checker-field textarea {
+  display: block; width: 100%; min-height: 310px; resize: vertical; padding: 16px;
+  color: var(--ink); background: #fbfcfb; border: 1px solid #aabbb0; border-radius: 10px;
+  font: inherit; font-size: 1rem; line-height: 1.6;
+}
+.checker-field textarea::placeholder { color: #65736b; opacity: 1; }
+.checker-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 22px; }
+.checker-actions button { font: inherit; cursor: pointer; }
+.btn-secondary, .btn-plain {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 11px 18px;
+  border-radius: 10px; font-weight: 700;
+}
+.btn-secondary { color: var(--accent-strong); background: var(--panel); border: 1px solid var(--accent); }
+.btn-secondary:hover { background: var(--accent-soft); }
+.btn-plain { color: var(--muted); background: transparent; border: 1px solid transparent; }
+.btn-plain:hover { color: var(--ink); background: var(--summary-bg); }
+.checker-privacy { max-width: 820px; margin: 16px 0 0; color: var(--muted); font-size: .88rem; line-height: 1.6; }
+.checker-error, .noscript-note { margin: 18px 0 0; padding: 14px 16px; color: #762d1e; background: var(--note-soft); border: 1px solid #e9c9bf; border-radius: 10px; }
+.tool-results { margin-top: 32px; padding-top: 30px; border-top: 2px solid var(--ink); scroll-margin-top: 100px; }
+.tool-results:focus { outline: none; }
+.result-summary { margin: 0; color: var(--ink); font-family: var(--font-display); font-size: 1.55rem; font-weight: 800; line-height: 1.4; }
+.result-note { max-width: 850px; margin: 10px 0 24px; color: var(--muted); font-size: .92rem; line-height: 1.65; }
+.result-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.result-group { padding: 22px; background: var(--summary-bg); border: 1px solid var(--line); border-radius: 12px; }
+.result-group h3, .result-next h3 { margin: 0 0 12px; font-size: 1.1rem; line-height: 1.4; }
+.result-group ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.result-group li { padding: 6px 10px; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; font-weight: 650; }
+.result-group p { margin: 0; color: var(--muted); }
+.result-matched { border-top: 3px solid var(--accent); }
+.result-missing { border-top: 3px solid var(--note); }
+.result-next { margin-top: 22px; padding: 22px; background: var(--accent-soft); border-radius: 12px; }
+.result-next ol { margin: 0; padding-left: 1.3rem; }
+.result-next li { margin: 8px 0; line-height: 1.6; }
+.extra-skills { margin-top: 20px; padding: 16px 20px; border: 1px solid var(--line); border-radius: 10px; }
+.extra-skills summary { min-height: 44px; cursor: pointer; font-weight: 700; }
+.extra-skills ul { columns: 2; padding-left: 1.3rem; }
+.extra-skills p { color: var(--muted); font-size: .9rem; line-height: 1.6; }
+.tool-guide { margin: 52px auto 20px; }
 
 .page-head { max-width: 1020px; margin: 0 0 40px; padding: 56px 0 42px; border-bottom: 1px solid var(--line); }
 .page-head h1 { max-width: 980px; font-size: clamp(2.35rem, 4.7vw, 4rem); line-height: 1.3; }
@@ -1633,6 +1831,10 @@ code { padding: .12rem .42rem; background: var(--accent-soft); border-radius: 6p
   .home-hero { padding: 40px 0 50px; }
   .home-hero h1 { font-size: clamp(2.65rem, 12vw, 4rem); }
   .lead { font-size: 1.08rem; }
+  .tool-promo { align-items: flex-start; flex-direction: column; padding: 26px; }
+  .checker-inputs, .result-grid { grid-template-columns: 1fr; }
+  .checker-field textarea { min-height: 260px; }
+  .tool-guide { margin-top: 42px; }
   .hero-workbench { padding: 12px; transform: none; animation-name: workbench-enter-mobile; }
   .resume-sheet { padding: 22px; }
   .guide-category { padding: 42px 0; }
@@ -1673,6 +1875,15 @@ code { padding: .12rem .42rem; background: var(--accent-soft); border-radius: 6p
   .annotation { margin-top: 14px; padding: 12px 14px; }
   .annotation p { line-height: 1.5; }
   .value-prop { padding: 24px 20px; }
+  .tool-promo { padding: 22px 20px; gap: 22px; }
+  .tool-promo h2 { font-size: 1.55rem; }
+  .tool-promo .btn-primary { width: 100%; }
+  .checker-shell { padding: 22px 18px; }
+  .checker-heading h2 { font-size: 1.5rem; }
+  .checker-actions { align-items: stretch; flex-direction: column; }
+  .checker-actions button { width: 100%; }
+  .result-summary { font-size: 1.3rem; }
+  .extra-skills ul { columns: 1; }
   .takeaways-box, .cta-box { padding: 22px 20px; }
   .author-box { gap: 14px; }
   .author-avatar { width: 44px; height: 44px; }
@@ -1699,6 +1910,7 @@ def main() -> None:
     build_home(nav_html)
     build_status(nav_html)
     build_templates(nav_html)
+    build_keyword_checker(nav_html)
     for page in PAGES:
         build_page(page, nav_html)
     for page in LEGAL_PAGES:

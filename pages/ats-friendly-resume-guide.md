@@ -108,6 +108,14 @@ The rule is simple: never add a keyword you cannot defend, and never hide a real
 If the posting says "REST APIs" and your bullet says "built a small backend service", rewrite it as "built a REST API".
 Same truth, searchable language.
 
+## Compare your resume with the job description
+
+Use the [free ATS keyword checker](/ats-keyword-checker) to compare recognized technical skills in both documents. Paste the complete job description and the text from your final resume, then review which supported terms appear in both and which are not found in the resume.
+
+The result is a text comparison, not an employer ATS score. A missing term is a prompt to check for vague wording, not permission to claim a skill you do not have. If you used a required tool, make that evidence explicit in a project or experience bullet. If you did not, leave the term out and focus on the qualifications you can defend.
+
+The comparison runs locally in your browser and does not upload or save your resume. It also cannot test formatting, so complete the plain-text parsing check below before submitting the application.
+
 ## ATS friendly resume example for an entry-level tech candidate
 
 **Jane Doe**  

@@ -1,0 +1,1272 @@
+{
+  "summary": {
+    "files_checked": 37,
+    "duplicate_titles": {},
+    "duplicate_descriptions": {},
+    "missing_or_multiple_titles": {},
+    "missing_or_multiple_descriptions": {},
+    "missing_or_multiple_canonicals": {},
+    "missing_or_multiple_h1": {},
+    "robots_directives": {},
+    "images_missing_alt": {},
+    "anchors_without_href": {},
+    "invalid_schema": {},
+    "external_links_without_sponsored_or_nofollow": {}
+  },
+  "pages": {
+    "site\\404.html": {
+      "title": "Page Not Found | Resume Path Lab",
+      "descriptions": [
+        "The page you are looking for does not exist."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/404"
+      ],
+      "robots": [],
+      "h1": [
+        "This page does not exist"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 31,
+      "anchors_without_href": [],
+      "external_links": [],
+      "schema_types": []
+    },
+    "site\\about.html": {
+      "title": "About Resume Path Lab",
+      "descriptions": [
+        "What Resume Path Lab publishes, why it exists, and how we write our entry-level resume guides."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/about"
+      ],
+      "robots": [],
+      "h1": [
+        "About Resume Path Lab"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 30,
+      "anchors_without_href": [],
+      "external_links": [],
+      "schema_types": []
+    },
+    "site\\ats-keyword-checker.html": {
+      "title": "Free ATS Keyword Checker for Tech Resumes | Resume Path Lab",
+      "descriptions": [
+        "Compare a job description with your resume using a free, private ATS keyword checker. See matched and missing technical skills without sign-up or upload."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/ats-keyword-checker"
+      ],
+      "robots": [],
+      "h1": [
+        "ATS Keyword Checker for Technical Resumes"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 34,
+      "anchors_without_href": [],
+      "external_links": [],
+      "schema_types": [
+        "WebApplication",
+        "BreadcrumbList"
+      ]
+    },
+    "site\\contact.html": {
+      "title": "Contact Resume Path Lab",
+      "descriptions": [
+        "How to reach Resume Path Lab: corrections, suggestions, feedback, and privacy requests."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/contact"
+      ],
+      "robots": [],
+      "h1": [
+        "Contact Resume Path Lab"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 30,
+      "anchors_without_href": [],
+      "external_links": [],
+      "schema_types": []
+    },
+    "site\\disclaimer.html": {
+      "title": "Disclaimer",
+      "descriptions": [
+        "Disclaimers for Resume Path Lab content, including our affiliate link disclosure."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/disclaimer"
+      ],
+      "robots": [],
+      "h1": [
+        "Disclaimer"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 30,
+      "anchors_without_href": [],
+      "external_links": [],
+      "schema_types": []
+    },
+    "site\\editorial-policy.html": {
+      "title": "Editorial Policy",
+      "descriptions": [
+        "How Resume Path Lab creates, reviews, and updates its resume guides, and our independence commitments."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/editorial-policy"
+      ],
+      "robots": [],
+      "h1": [
+        "Editorial Policy"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 30,
+      "anchors_without_href": [],
+      "external_links": [],
+      "schema_types": []
+    },
+    "site\\index.html": {
+      "title": "Resume Path Lab | Free Entry-Level Tech Resume Examples",
+      "descriptions": [
+        "Free, copy-ready resume examples and templates for entry-level machine learning engineers, software engineers, and data scientists with no experience."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/"
+      ],
+      "robots": [],
+      "h1": [
+        "Your projects are the experience."
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 60,
+      "anchors_without_href": [],
+      "external_links": [],
+      "schema_types": [
+        "Organization"
+      ]
+    },
+    "site\\privacy-policy.html": {
+      "title": "Privacy Policy",
+      "descriptions": [
+        "What information Resume Path Lab collects, how cookies and advertising work, and your choices."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/privacy-policy"
+      ],
+      "robots": [],
+      "h1": [
+        "Privacy Policy"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 30,
+      "anchors_without_href": [],
+      "external_links": [],
+      "schema_types": []
+    },
+    "site\\status.html": {
+      "title": "Status | Resume Path Lab",
+      "descriptions": [
+        "Live pages and roadmap for Resume Path Lab."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/status"
+      ],
+      "robots": [],
+      "h1": [
+        "Site Status"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 31,
+      "anchors_without_href": [],
+      "external_links": [],
+      "schema_types": []
+    },
+    "site\\templates.html": {
+      "title": "Free Resume Templates (Word) | Resume Path Lab",
+      "descriptions": [
+        "Download three free, ATS-safe Word resume templates for entry-level machine learning, software, and data roles. No sign-up required."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/templates"
+      ],
+      "robots": [],
+      "h1": [
+        "Free Resume Templates for Entry-Level Tech Roles"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 33,
+      "anchors_without_href": [],
+      "external_links": [],
+      "schema_types": []
+    },
+    "site\\terms.html": {
+      "title": "Terms of Use",
+      "descriptions": [
+        "The terms for using Resume Path Lab, including acceptable use and liability limits."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/terms"
+      ],
+      "robots": [],
+      "h1": [
+        "Terms of Use"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 30,
+      "anchors_without_href": [],
+      "external_links": [],
+      "schema_types": []
+    },
+    "site\\pages\\ats-friendly-resume-guide.html": {
+      "title": "ATS-Friendly Resume for Tech Jobs: Format Rules & Example",
+      "descriptions": [
+        "What an ATS actually does, the formatting rules that keep a tech resume parseable, a keyword-matching method, and a full ATS-friendly example."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/pages/ats-friendly-resume-guide"
+      ],
+      "robots": [],
+      "h1": [
+        "ATS-Friendly Resume for Tech Jobs: Format Rules & Example"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 76,
+      "anchors_without_href": [],
+      "external_links": [
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://resumegenius.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://zety.com/",
+          "rel": "sponsored noopener"
+        }
+      ],
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ]
+    },
+    "site\\pages\\data-analyst-intern-resume.html": {
+      "title": "Data Analyst Intern Resume: Example & Project Guide",
+      "descriptions": [
+        "Data analyst intern resume example and project guide: present SQL, Excel, coursework, dashboards, and validation without professional experience."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/pages/data-analyst-intern-resume"
+      ],
+      "robots": [],
+      "h1": [
+        "Data Analyst Intern Resume: Example & Project Guide"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 72,
+      "anchors_without_href": [],
+      "external_links": [
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://resumegenius.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://zety.com/",
+          "rel": "sponsored noopener"
+        }
+      ],
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ]
+    },
+    "site\\pages\\data-science-cover-letter-entry-level.html": {
+      "title": "Data Science Cover Letter Entry Level: Example & Templates",
+      "descriptions": [
+        "Entry-level data science cover letter example with the 4-paragraph structure, copy-ready paragraph templates, and the mistakes that get letters ignored."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/pages/data-science-cover-letter-entry-level"
+      ],
+      "robots": [],
+      "h1": [
+        "Data Science Cover Letter Entry Level: Example & Templates"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 68,
+      "anchors_without_href": [],
+      "external_links": [
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://resumegenius.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://zety.com/",
+          "rel": "sponsored noopener"
+        }
+      ],
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ]
+    },
+    "site\\pages\\data-science-internship-resume.html": {
+      "title": "Data Science Internship Resume: Example & Guide",
+      "descriptions": [
+        "Data science internship resume example and guide: frame coursework, projects, and analysis clearly, with copy-ready bullets and a final review checklist."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/pages/data-science-internship-resume"
+      ],
+      "robots": [],
+      "h1": [
+        "Data Science Internship Resume: Example & Guide"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 68,
+      "anchors_without_href": [],
+      "external_links": [
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://resumegenius.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://zety.com/",
+          "rel": "sponsored noopener"
+        }
+      ],
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ]
+    },
+    "site\\pages\\entry-level-cloud-engineer-resume.html": {
+      "title": "Entry-Level Cloud Engineer Resume: Example & Projects",
+      "descriptions": [
+        "Entry-level cloud engineer resume example and project guide: show deployment, IAM, logging, infrastructure, and cost awareness without inflated claims."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/pages/entry-level-cloud-engineer-resume"
+      ],
+      "robots": [],
+      "h1": [
+        "Entry-Level Cloud Engineer Resume: Example & Projects"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 70,
+      "anchors_without_href": [],
+      "external_links": [
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://resumegenius.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://zety.com/",
+          "rel": "sponsored noopener"
+        }
+      ],
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ]
+    },
+    "site\\pages\\entry-level-data-analyst-resume.html": {
+      "title": "Entry-Level Data Analyst Resume: Example & Template",
+      "descriptions": [
+        "Entry-level data analyst resume example with SQL, Excel, and visualization project bullets. Copy-ready template for first data analyst jobs."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/pages/entry-level-data-analyst-resume"
+      ],
+      "robots": [],
+      "h1": [
+        "Entry-Level Data Analyst Resume: Example & Template"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 72,
+      "anchors_without_href": [],
+      "external_links": [
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://resumegenius.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://zety.com/",
+          "rel": "sponsored noopener"
+        }
+      ],
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ]
+    },
+    "site\\pages\\entry-level-data-engineer-resume.html": {
+      "title": "Entry-Level Data Engineer Resume: Example & Projects",
+      "descriptions": [
+        "Entry-level data engineer resume example and project guide: show SQL, Python, pipelines, validation, and data quality without production-scale claims."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/pages/entry-level-data-engineer-resume"
+      ],
+      "robots": [],
+      "h1": [
+        "Entry-Level Data Engineer Resume: Example & Projects"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 70,
+      "anchors_without_href": [],
+      "external_links": [
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://resumegenius.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://zety.com/",
+          "rel": "sponsored noopener"
+        }
+      ],
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ]
+    },
+    "site\\pages\\entry-level-data-science-resume.html": {
+      "title": "Entry-Level Data Science Resume: Example & Template",
+      "descriptions": [
+        "Entry-level data science resume example with a copy-ready template. Learn how to frame projects, skills, and coursework for your first data job."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/pages/entry-level-data-science-resume"
+      ],
+      "robots": [],
+      "h1": [
+        "Entry-Level Data Science Resume: Example & Template"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 74,
+      "anchors_without_href": [],
+      "external_links": [
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://resumegenius.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://zety.com/",
+          "rel": "sponsored noopener"
+        }
+      ],
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ]
+    },
+    "site\\pages\\entry-level-machine-learning-engineer-resume.html": {
+      "title": "Entry-Level Machine Learning Engineer Resume Example",
+      "descriptions": [
+        "Entry-level machine learning engineer resume example with a copy-ready template. Turn software or data projects into ML resume bullets that get interviews."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/pages/entry-level-machine-learning-engineer-resume"
+      ],
+      "robots": [],
+      "h1": [
+        "Entry-Level Machine Learning Engineer Resume Example"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 79,
+      "anchors_without_href": [],
+      "external_links": [
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://resumegenius.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://zety.com/",
+          "rel": "sponsored noopener"
+        }
+      ],
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ]
+    },
+    "site\\pages\\entry-level-software-developer-portfolio.html": {
+      "title": "Entry-Level Developer Portfolio: Projects & Examples",
+      "descriptions": [
+        "Entry-level software developer portfolio guide: choose projects, write useful READMEs, show validation, and connect your best work to resume bullets."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/pages/entry-level-software-developer-portfolio"
+      ],
+      "robots": [],
+      "h1": [
+        "Entry-Level Developer Portfolio: Projects & Examples"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 70,
+      "anchors_without_href": [],
+      "external_links": [
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://resumegenius.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://zety.com/",
+          "rel": "sponsored noopener"
+        }
+      ],
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ]
+    },
+    "site\\pages\\how-to-list-projects-on-resume.html": {
+      "title": "How to List Projects on a Resume: Bullets & Examples",
+      "descriptions": [
+        "How to list projects on a resume: choose relevant work, order entries, write evidence-based bullets, handle team projects, and avoid invented metrics."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/pages/how-to-list-projects-on-resume"
+      ],
+      "robots": [],
+      "h1": [
+        "How to List Projects on a Resume: Bullets & Examples"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 70,
+      "anchors_without_href": [],
+      "external_links": [
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://resumegenius.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://zety.com/",
+          "rel": "sponsored noopener"
+        }
+      ],
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ]
+    },
+    "site\\pages\\how-to-write-machine-learning-resume-without-experience.html": {
+      "title": "How to Write a Machine Learning Resume Without Experience",
+      "descriptions": [
+        "How to write a machine learning resume without experience: the 7-step method to turn software, CS, or data projects into credible ML resume proof."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/pages/how-to-write-machine-learning-resume-without-experience"
+      ],
+      "robots": [],
+      "h1": [
+        "How to Write a Machine Learning Resume Without Experience"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 78,
+      "anchors_without_href": [],
+      "external_links": [
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://resumegenius.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://zety.com/",
+          "rel": "sponsored noopener"
+        }
+      ],
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ]
+    },
+    "site\\pages\\internship-resume-computer-science.html": {
+      "title": "Computer Science Internship Resume: Example & Project Guide",
+      "descriptions": [
+        "Computer science internship resume example and guide: present coursework, coding projects, tutoring, and skills without formal work experience."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/pages/internship-resume-computer-science"
+      ],
+      "robots": [],
+      "h1": [
+        "Computer Science Internship Resume: Example & Project Guide"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 70,
+      "anchors_without_href": [],
+      "external_links": [
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://resumegenius.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://zety.com/",
+          "rel": "sponsored noopener"
+        }
+      ],
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ]
+    },
+    "site\\pages\\kaggle-projects-for-resume.html": {
+      "title": "Kaggle Projects for a Resume: What Counts",
+      "descriptions": [
+        "Learn which Kaggle projects count on a resume, how to write competition and notebook bullets, and when a personal project beats a Kaggle ranking."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/pages/kaggle-projects-for-resume"
+      ],
+      "robots": [],
+      "h1": [
+        "Kaggle Projects for a Resume: What Counts"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 73,
+      "anchors_without_href": [],
+      "external_links": [
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://resumegenius.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://zety.com/",
+          "rel": "sponsored noopener"
+        }
+      ],
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ]
+    },
+    "site\\pages\\machine-learning-engineer-cover-letter.html": {
+      "title": "Machine Learning Engineer Cover Letter: Entry-Level Example",
+      "descriptions": [
+        "An entry-level machine learning engineer cover letter example with a section-by-section breakdown, copy-ready paragraph templates, and common mistakes."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/pages/machine-learning-engineer-cover-letter"
+      ],
+      "robots": [],
+      "h1": [
+        "Machine Learning Engineer Cover Letter: Entry-Level Example"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 68,
+      "anchors_without_href": [],
+      "external_links": [
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://resumegenius.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://zety.com/",
+          "rel": "sponsored noopener"
+        }
+      ],
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ]
+    },
+    "site\\pages\\machine-learning-intern-resume.html": {
+      "title": "Machine Learning Intern Resume: Example & Project Guide",
+      "descriptions": [
+        "Machine learning intern resume example and project guide: show baselines, validation, coursework, and model decisions without professional experience."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/pages/machine-learning-intern-resume"
+      ],
+      "robots": [],
+      "h1": [
+        "Machine Learning Intern Resume: Example & Project Guide"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 72,
+      "anchors_without_href": [],
+      "external_links": [
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://resumegenius.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://zety.com/",
+          "rel": "sponsored noopener"
+        }
+      ],
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ]
+    },
+    "site\\pages\\machine-learning-projects-for-resume.html": {
+      "title": "Machine Learning Projects for a Resume: Beginner Guide",
+      "descriptions": [
+        "The best machine learning projects for a resume as a beginner, with copy-ready bullet templates and tips for mapping projects to job descriptions."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/pages/machine-learning-projects-for-resume"
+      ],
+      "robots": [],
+      "h1": [
+        "Machine Learning Projects for a Resume: Beginner Guide"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 82,
+      "anchors_without_href": [],
+      "external_links": [
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://resumegenius.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://zety.com/",
+          "rel": "sponsored noopener"
+        }
+      ],
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ]
+    },
+    "site\\pages\\machine-learning-resume-summary-examples.html": {
+      "title": "Machine Learning Resume Summary: 8 Examples",
+      "descriptions": [
+        "8 copy-ready machine learning resume summary examples for entry-level candidates: CS grads, career changers, and Kaggle competitors."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/pages/machine-learning-resume-summary-examples"
+      ],
+      "robots": [],
+      "h1": [
+        "Machine Learning Resume Summary: 8 Examples"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 68,
+      "anchors_without_href": [],
+      "external_links": [
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://resumegenius.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://zety.com/",
+          "rel": "sponsored noopener"
+        }
+      ],
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ]
+    },
+    "site\\pages\\python-projects-for-resume.html": {
+      "title": "Python Projects for a Resume: 10 That Beat Coursework",
+      "descriptions": [
+        "The best Python projects for a resume have users, data, or a deploy. Ten ideas ranked by interview value, plus copy-ready bullet formulas for each."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/pages/python-projects-for-resume"
+      ],
+      "robots": [],
+      "h1": [
+        "Python Projects for a Resume: 10 That Beat Coursework"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 61,
+      "anchors_without_href": [],
+      "external_links": [
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://resumegenius.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://zety.com/",
+          "rel": "sponsored noopener"
+        }
+      ],
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ]
+    },
+    "site\\pages\\react-projects-for-resume.html": {
+      "title": "React Projects for a Resume: Ideas & Copy-Ready Bullets",
+      "descriptions": [
+        "React projects for a resume: practical ideas with state, accessibility, API handling, testing, and copy-ready bullets for entry-level developers."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/pages/react-projects-for-resume"
+      ],
+      "robots": [],
+      "h1": [
+        "React Projects for a Resume: Ideas & Copy-Ready Bullets"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 68,
+      "anchors_without_href": [],
+      "external_links": [
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://resumegenius.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://zety.com/",
+          "rel": "sponsored noopener"
+        }
+      ],
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ]
+    },
+    "site\\pages\\resume-skills-section-tech.html": {
+      "title": "Tech Resume Skills Section: What to List & How to Group It",
+      "descriptions": [
+        "How to write a tech resume skills section with no experience: what to list, how to group skills, ATS keyword rules, and copy-ready templates."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/pages/resume-skills-section-tech"
+      ],
+      "robots": [],
+      "h1": [
+        "Tech Resume Skills Section: What to List & How to Group It"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 66,
+      "anchors_without_href": [],
+      "external_links": [
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://resumegenius.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://zety.com/",
+          "rel": "sponsored noopener"
+        }
+      ],
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ]
+    },
+    "site\\pages\\resume-summary-no-experience.html": {
+      "title": "Resume Summary With No Experience: Examples & Formula",
+      "descriptions": [
+        "Resume summary with no experience: a practical formula, examples by background, and rewrites that turn projects and coursework into credible evidence."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/pages/resume-summary-no-experience"
+      ],
+      "robots": [],
+      "h1": [
+        "Resume Summary With No Experience: Examples & Formula"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 68,
+      "anchors_without_href": [],
+      "external_links": [
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://resumegenius.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://zety.com/",
+          "rel": "sponsored noopener"
+        }
+      ],
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ]
+    },
+    "site\\pages\\resume-with-no-work-experience.html": {
+      "title": "How to Write a Resume With No Work Experience: Guide",
+      "descriptions": [
+        "How to write a resume with no work experience: a complete first-resume example, plus how to fill the page with coursework, projects, and volunteering."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/pages/resume-with-no-work-experience"
+      ],
+      "robots": [],
+      "h1": [
+        "How to Write a Resume With No Work Experience: Guide"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 66,
+      "anchors_without_href": [],
+      "external_links": [
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://resumegenius.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://zety.com/",
+          "rel": "sponsored noopener"
+        }
+      ],
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ]
+    },
+    "site\\pages\\software-engineer-cover-letter-entry-level.html": {
+      "title": "Software Engineer Cover Letter: Entry-Level Example & Guide",
+      "descriptions": [
+        "Software engineer cover letter example for entry-level candidates: connect projects, testing, and teamwork to the role with copy-ready paragraphs."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/pages/software-engineer-cover-letter-entry-level"
+      ],
+      "robots": [],
+      "h1": [
+        "Software Engineer Cover Letter: Entry-Level Example & Guide"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 66,
+      "anchors_without_href": [],
+      "external_links": [
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://resumegenius.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://zety.com/",
+          "rel": "sponsored noopener"
+        }
+      ],
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ]
+    },
+    "site\\pages\\software-engineer-resume-no-experience.html": {
+      "title": "Software Engineer Resume With No Experience: Example & Guide",
+      "descriptions": [
+        "Software engineer resume with no experience: real example, copy-ready template, and steps to turn projects and coursework into interview-worthy bullets."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/pages/software-engineer-resume-no-experience"
+      ],
+      "robots": [],
+      "h1": [
+        "Software Engineer Resume With No Experience: Example & Guide"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 76,
+      "anchors_without_href": [],
+      "external_links": [
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://resumegenius.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://zety.com/",
+          "rel": "sponsored noopener"
+        }
+      ],
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ]
+    },
+    "site\\pages\\sql-projects-for-resume.html": {
+      "title": "SQL Projects for a Resume: 8 Ideas & Copy-Ready Bullets",
+      "descriptions": [
+        "SQL projects for a resume: eight practical ideas with schemas, validation checks, and copy-ready bullets for analyst and data engineering roles."
+      ],
+      "canonicals": [
+        "https://resumepathlab.com/pages/sql-projects-for-resume"
+      ],
+      "robots": [],
+      "h1": [
+        "SQL Projects for a Resume: 8 Ideas & Copy-Ready Bullets"
+      ],
+      "images": 0,
+      "missing_alt": [],
+      "anchors": 68,
+      "anchors_without_href": [],
+      "external_links": [
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://www.kickresume.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://resumegenius.com/",
+          "rel": "sponsored noopener"
+        },
+        {
+          "href": "https://zety.com/",
+          "rel": "sponsored noopener"
+        }
+      ],
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ]
+    }
+  }
+}

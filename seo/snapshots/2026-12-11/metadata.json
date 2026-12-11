@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://resumepathlab.com/robots.txt",
+    "file": "robots.txt",
+    "status": 403,
+    "final_url": "https://resumepathlab.com/robots.txt",
+    "content_type": "text/plain; charset=UTF-8",
+    "x_robots_tag": null,
+    "bytes": 17,
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://resumepathlab.com/sitemap.xml",
+    "file": "sitemap.xml",
+    "status": 403,
+    "final_url": "https://resumepathlab.com/sitemap.xml",
+    "content_type": "text/plain; charset=UTF-8",
+    "x_robots_tag": null,
+    "bytes": 17,
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://resumepathlab.com/",
+    "file": "home.html",
+    "status": 403,
+    "final_url": "https://resumepathlab.com/",
+    "content_type": "text/plain; charset=UTF-8",
+    "x_robots_tag": null,
+    "bytes": 17,
+    "error": "HTTP Error 403: Forbidden"
+  }
+]

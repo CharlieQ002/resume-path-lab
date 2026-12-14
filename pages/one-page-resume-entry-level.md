@@ -7,8 +7,8 @@ description: "One-page entry-level resume guide: choose sections, cut repetition
 summary: "Build a focused one-page resume with section priorities, editing examples, and layout checks that preserve proof instead of cramming content."
 template: software-engineer-resume-no-experience-template.docx
 related: ["resume-with-no-work-experience", "ats-friendly-resume-guide", "resume-skills-section-tech", "how-to-list-projects-on-resume"]
-published: auto
-updated: auto
+published: 2026-12-14
+updated: 2026-12-14
 ---
 # One-Page Resume for Entry-Level Candidates: Format and Editing Guide
 

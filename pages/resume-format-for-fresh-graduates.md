@@ -7,8 +7,8 @@ description: "Fresh graduate resume format with section order, a complete exampl
 summary: "A fresh graduate resume format guide with section order, a complete example, and checks for clear, parseable, evidence-based presentation."
 template: software-engineer-resume-no-experience-template.docx
 related: ["resume-with-no-work-experience", "ats-friendly-resume-guide", "internship-resume-computer-science", "resume-skills-section-tech"]
-published: auto
-updated: auto
+published: 2026-12-16
+updated: 2026-12-16
 ---
 # Resume Format for Fresh Graduates: Section-by-Section Guide
 

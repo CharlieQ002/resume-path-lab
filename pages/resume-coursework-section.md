@@ -7,8 +7,8 @@ description: "Relevant coursework on a resume: when to include it, where to plac
 summary: "Learn to select, format, and place relevant coursework with examples for software, data, and career-change resumes, plus academic project bullets."
 template: software-engineer-resume-no-experience-template.docx
 related: ["internship-resume-computer-science", "resume-with-no-work-experience", "resume-skills-section-tech", "machine-learning-projects-for-resume"]
-published: auto
-updated: auto
+published: 2026-12-18
+updated: 2026-12-18
 ---
 # Relevant Coursework on a Resume: Examples and Placement
 

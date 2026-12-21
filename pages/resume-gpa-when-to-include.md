@@ -7,8 +7,8 @@ description: "When to include GPA on a resume: practical rules for students and 
 summary: "Decide when GPA helps a student resume, how to present scale and class rank accurately, and when projects should replace academic metrics."
 template: software-engineer-resume-no-experience-template.docx
 related: ["resume-with-no-work-experience", "internship-resume-computer-science", "resume-skills-section-tech", "ats-friendly-resume-guide"]
-published: auto
-updated: auto
+published: 2026-12-21
+updated: 2026-12-21
 ---
 # When to Include GPA on a Resume: Student and Graduate Guide
 

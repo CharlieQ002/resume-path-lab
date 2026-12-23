@@ -7,8 +7,8 @@ description: "Volunteer work on an entry-level resume: choose relevant activitie
 summary: "Turn volunteer work into credible resume evidence with selection rules, technical and non-technical examples, and copy-ready bullets."
 template: software-engineer-resume-no-experience-template.docx
 related: ["resume-with-no-work-experience", "how-to-list-projects-on-resume", "internship-resume-computer-science", "resume-skills-section-tech"]
-published: auto
-updated: auto
+published: 2026-12-23
+updated: 2026-12-23
 ---
 # Volunteer Work on an Entry-Level Resume: Examples and Bullets
 

@@ -7,8 +7,8 @@ description: "Part-time work on a resume: turn retail, tutoring, support, and ca
 summary: "Learn to select part-time work, rewrite duties as evidence, and connect customer service, tutoring, and campus roles to technical careers."
 template: software-engineer-resume-no-experience-template.docx
 related: ["resume-with-no-work-experience", "resume-skills-section-tech", "software-engineer-resume-no-experience", "internship-resume-computer-science"]
-published: auto
-updated: auto
+published: 2026-12-25
+updated: 2026-12-25
 ---
 # Part-Time Work on a Resume: Transferable Skills and Examples
 

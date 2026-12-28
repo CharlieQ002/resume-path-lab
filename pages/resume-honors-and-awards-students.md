@@ -7,8 +7,8 @@ description: "Honors and awards on a student resume: choose relevant recognition
 summary: "Select student honors and awards with clear issuer, date, selectivity, and relevance, including scholarships, competitions, and academic recognition."
 template: software-engineer-resume-no-experience-template.docx
 related: ["resume-with-no-work-experience", "resume-skills-section-tech", "internship-resume-computer-science", "ats-friendly-resume-guide"]
-published: auto
-updated: auto
+published: 2026-12-28
+updated: 2026-12-28
 ---
 # Honors and Awards on a Student Resume: Examples and Placement
 

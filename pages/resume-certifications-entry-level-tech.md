@@ -7,8 +7,8 @@ description: "Certifications on an entry-level tech resume: choose relevant cred
 summary: "Select technical certifications by relevance, present issuer and validity clearly, and support credentials with practical project evidence."
 template: software-engineer-resume-no-experience-template.docx
 related: ["ats-friendly-resume-guide", "resume-skills-section-tech", "software-engineer-resume-no-experience", "entry-level-data-engineer-resume"]
-published: auto
-updated: auto
+published: 2026-12-30
+updated: 2026-12-30
 ---
 # Certifications on an Entry-Level Tech Resume: What Counts
 

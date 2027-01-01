@@ -7,8 +7,8 @@ description: "References on an entry-level resume: when to provide them, whom to
 summary: "Learn when entry-level candidates should share references, whom to ask, and how to prepare a separate list without wasting resume space."
 template: software-engineer-resume-no-experience-template.docx
 related: ["resume-with-no-work-experience", "internship-resume-computer-science", "resume-skills-section-tech", "ats-friendly-resume-guide"]
-published: auto
-updated: auto
+published: 2027-01-01
+updated: 2027-01-01
 ---
 # References on an Entry-Level Resume: When and How to List Them
 
